@@ -10,7 +10,7 @@ After all, nobody better than a balding, middle-aged cis white guy to mansplain 
 
 # Working with other people
 
-* [The Manager's Path](http://shop.oreilly.com/product/0636920056843.do) by Camille Fournier is a great book for 
+* [Help! I have a Manager!](https://wizardzines.com/zines/manager/) by [Julia Evans](https://jvns.ca/) is a great book for those who would cultivate a good working relationship with their manager - and could also be useful for those who are already managers. The page on "What to discuss at 1:1 meetings" should be framed and hung on cubicle walls...
 
 # Engineer to Manager
 
