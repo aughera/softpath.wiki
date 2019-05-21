@@ -10,7 +10,11 @@ After all, nobody better than a balding, middle-aged cis white guy to mansplain 
 
 # Working with other people
 
-* The Manager's Path by Camille Fournier
+* [The Manager's Path](http://shop.oreilly.com/product/0636920056843.do) by Camille Fournier is a great book for 
 
 # Engineer to Manager
 
+* [The Manager's Path](http://shop.oreilly.com/product/0636920056843.do) by [Camille Fournier](https://twitter.com/skamille) is a great book for 
+those both seeking to become a manager and those who work for one
+
+* [Engineer to Manager](https://www.youtube.com/watch?v=qaHEy1I2M5Q&t=1176s) : a talk by [David Loftesness](https://twitter.com/dloft), former Director of Engineering at Twitter.
