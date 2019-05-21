@@ -8,6 +8,7 @@ After all, nobody better than a balding, middle-aged cis white guy to mansplain 
 * [Why Design Should Include Everyone](https://www.ted.com/talks/sinead_burke_why_design_should_include_everyone) by [Sinéad Burke](https://www.sinead-burke.com/)
 * [Growing up as a young black girl in Dublin](https://youtu.be/MrSw9a9gqMU) by [Emma Dabiri](https://www.instagram.com/emmadabiri/)
 * [Yu Ming Is Ainm Dom](https://www.youtube.com/watch?v=JqYtG9BNhfM) - My Name Is Yu Ming
+* [I got 99 problems...but palsy ain't one](https://www.ted.com/talks/maysoon_zayid_i_got_99_problems_palsy_is_just_one?utm_campaign=tedspread&utm_medium=referral&utm_source=tedcomshare) by [Maysoon Zayid](https://maysoon.com/)
 
 # Working with other people
 
