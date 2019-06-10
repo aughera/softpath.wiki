@@ -24,3 +24,5 @@ those both seeking to become a manager and those who work for one
 * [Engineer to Manager](https://www.youtube.com/watch?v=qaHEy1I2M5Q&t=1176s) : a talk by [David Loftesness](https://twitter.com/dloft), former Director of Engineering at Twitter.
 
 * [Ask A Manager](https://t.co/C3ekQ4SlPR) - Alison dispenses both clues and advice
+
+* [@Geek_Manager](https://twitter.com/Geek_Manager)
