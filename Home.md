@@ -14,10 +14,13 @@ After all, nobody better than a balding, middle-aged cis white guy to mansplain 
 
 * [Help! I have a Manager!](https://wizardzines.com/zines/manager/) by [Julia Evans](https://jvns.ca/) is a great zine for those who would cultivate a good working relationship with their manager.
 The page on "What to discuss at 1:1 meetings" should be framed and hung on cubicle walls...
+* [Never Eat Alone](https://www.goodreads.com/book/show/84699.Never_Eat_Alone) by [@ferrazzi](https://twitter.com/ferrazzi)
 
-# Engineer to Manager
+# People Management
 
 * [The Manager's Path](http://shop.oreilly.com/product/0636920056843.do) by [Camille Fournier](https://twitter.com/skamille) is a great book for 
 those both seeking to become a manager and those who work for one
 
 * [Engineer to Manager](https://www.youtube.com/watch?v=qaHEy1I2M5Q&t=1176s) : a talk by [David Loftesness](https://twitter.com/dloft), former Director of Engineering at Twitter.
+
+* [Ask A Manager](https://t.co/C3ekQ4SlPR) - Alison dispenses both clues and advice
