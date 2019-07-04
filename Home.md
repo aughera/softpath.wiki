@@ -15,6 +15,7 @@ After all, nobody better than a balding, middle-aged cis white guy to mansplain 
 * [Help! I have a Manager!](https://wizardzines.com/zines/manager/) by [Julia Evans](https://jvns.ca/) is a great zine for those who would cultivate a good working relationship with their manager.
 The page on "What to discuss at 1:1 meetings" should be framed and hung on cubicle walls...
 * [Never Eat Alone](https://www.goodreads.com/book/show/84699.Never_Eat_Alone) by [@ferrazzi](https://twitter.com/ferrazzi)
+* [9 Lessons from growing up at Google](https://www.linkedin.com/pulse/9-lessons-from-growing-up-google-bridgette-beam/) by [Bridgette Beam](http://bridgetoadventure.blogspot.com/)
 
 # People Management
 
