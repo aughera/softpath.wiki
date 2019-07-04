@@ -19,11 +19,17 @@ The page on "What to discuss at 1:1 meetings" should be framed and hung on cubic
 
 # People Management
 
-* [The Manager's Path](http://shop.oreilly.com/product/0636920056843.do) by [Camille Fournier](https://twitter.com/skamille) is a great book for 
-those both seeking to become a manager and those who work for one
-
 * [Engineer to Manager](https://www.youtube.com/watch?v=qaHEy1I2M5Q&t=1176s) : a talk by [David Loftesness](https://twitter.com/dloft), former Director of Engineering at Twitter.
 
 * [Ask A Manager](https://t.co/C3ekQ4SlPR) - Alison dispenses both clues and advice
 
 * [@Geek_Manager](https://twitter.com/Geek_Manager)
+
+# Books
+
+* [The Manager's Path](http://shop.oreilly.com/product/0636920056843.do) by [Camille Fournier](https://twitter.com/skamille) is a great book for 
+those both seeking to become a manager and those who work for one
+
+* [Crucial Conversations](https://www.amazon.co.uk/dp/B005K0AYH4/?coliid=I38UQSOD4BO96B&colid=3OCDWMO28C77L&psc=0&ref_=lv_ov_lig_dp_it) by Kerry Patterson and Joseph Grenny
+
+* [Radical Candor](https://www.amazon.co.uk/dp/B01LW1LESC/?coliid=I3NE6C94YZN1WU&colid=3OCDWMO28C77L&psc=0&ref_=lv_ov_lig_dp_it) by Kim Scott
