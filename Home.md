@@ -17,6 +17,10 @@ The page on "What to discuss at 1:1 meetings" should be framed and hung on cubic
 * [Never Eat Alone](https://www.goodreads.com/book/show/84699.Never_Eat_Alone) by [@ferrazzi](https://twitter.com/ferrazzi)
 * [9 Lessons from growing up at Google](https://www.linkedin.com/pulse/9-lessons-from-growing-up-google-bridgette-beam/) by [Bridgette Beam](http://bridgetoadventure.blogspot.com/)
 
+# Senior Engineering
+
+* [The Senior Engineer’s Guide to Helping Others Make Decisions](https://silverwraith.com/blog/2017/10/the-senior-engineers-guide-to-helping-others-make-decisions/) by Av
+
 # People Management
 
 * [Engineer to Manager](https://www.youtube.com/watch?v=qaHEy1I2M5Q&t=1176s) : a talk by [David Loftesness](https://twitter.com/dloft), former Director of Engineering at Twitter.
