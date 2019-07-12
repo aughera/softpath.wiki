@@ -19,7 +19,7 @@ The page on "What to discuss at 1:1 meetings" should be framed and hung on cubic
 
 # Senior Engineering
 
-* [The Senior Engineer’s Guide to Helping Others Make Decisions](https://silverwraith.com/blog/2017/10/the-senior-engineers-guide-to-helping-others-make-decisions/) by Av
+* [The Senior Engineer’s Guide to Helping Others Make Decisions](https://silverwraith.com/blog/2017/10/the-senior-engineers-guide-to-helping-others-make-decisions/) by Av is a great article with examples showing different ways a Senior Engineer can interact with a Junior Engineer when scoping a task - and how the former's attitude & experiences can **heavily** influence both the output of and the behaviour of the latter!
 
 # People Management
 
