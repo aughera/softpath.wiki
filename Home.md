@@ -33,7 +33,7 @@ The page on "What to discuss at 1:1 meetings" should be framed and hung on cubic
 
 * [Engineer to Manager](https://www.youtube.com/watch?v=qaHEy1I2M5Q&t=1176s) : a talk by [David Loftesness](https://twitter.com/dloft), former Director of Engineering at Twitter.
 
-* [Ask A Manager](https://t.co/C3ekQ4SlPR) - Alison dispenses both clues and advice
+* [Ask A Manager](https://www.askamanager.org/) - Alison dispenses both clues and advice
 
 * [@Geek_Manager](https://twitter.com/Geek_Manager)
 
