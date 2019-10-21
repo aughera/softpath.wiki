@@ -25,6 +25,10 @@ The page on "What to discuss at 1:1 meetings" should be framed and hung on cubic
 
 * [The Senior Engineer’s Guide to Helping Others Make Decisions](https://silverwraith.com/blog/2017/10/the-senior-engineers-guide-to-helping-others-make-decisions/) by Av is a great article with examples showing different ways a Senior Engineer can interact with a Junior Engineer when scoping a task - and how the former's attitude & experiences can **heavily** influence both the output of and the behaviour of the latter!
 
+# Interviewing
+
+* [11 Reasons why I don't hire you](https://charity.wtf/2019/10/18/the-real-11-reasons-i-dont-hire-you/) by [Charity Majors](https://charity.wtf/) is an excellent article explaining (with a particular focus on early startups) how your needs and  the needs of the org with which you are interviewing _may_ not align..
+
 # People Management
 
 * [Engineer to Manager](https://www.youtube.com/watch?v=qaHEy1I2M5Q&t=1176s) : a talk by [David Loftesness](https://twitter.com/dloft), former Director of Engineering at Twitter.
